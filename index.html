@@ -346,7 +346,7 @@
         vowelMap:   { 'ी':'ि','ू':'ु' },
         sibilantMap:{ 'श':'स','ष':'स' },
         nasalMap:   { 'ङ':'न','ण':'न','ञ':'न','ं':'न्' },
-        vaBaMap:    { 'व':'ब' },
+        vaBaMap:    { 'व':'ब', 'रि‌':'ऋ' },
         normalize(t) {
             if (!t) return '';
             let n = t.normalize('NFC').replace(/\u200D/g,'').replace(/\u200C/g,'');
